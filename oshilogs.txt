@@ -12,43 +12,43 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Widya =====
-[1]Widya       |07:42:00 | 30-12-2026| login OK @widyafanisia | score=5130 rank=778
-[1]Widya       |07:42:00 | 30-12-2026| serverTime=2026-12-30T07:42:00.000Z local=2026-12-30T07:42:00.443Z
+[1]Widya       |07:45:40 | 31-12-2026| login OK @widyafanisia | score=5200 rank=743
+[1]Widya       |07:45:40 | 31-12-2026| serverTime=2026-12-31T07:45:40.000Z local=2026-12-31T07:45:40.794Z
 --> [1]Widya menjalankan: Claim Daily
-[1]Widya       |07:42:01 | 30-12-2026| daily: OK +10 poin score=5140
+[1]Widya       |07:45:42 | 31-12-2026| daily: OK +10 poin score=5210
 --> [1]Widya menjalankan: Auto All Tasks (5 pending)
-[1]Widya       |07:42:02 | 30-12-2026| [1/5] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/widyafanisia/status/2138178209076595201
-[1]Widya       |07:42:02 | 30-12-2026| delay 10s...
-[1]Widya       |07:42:13 | 30-12-2026| [2/5] b95dcff5 (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565
-[1]Widya       |07:42:13 | 30-12-2026| delay 10s...
-[1]Widya       |07:42:24 | 30-12-2026| [3/5] 6ad47d7e (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/widyafanisia/status/2138178523896977138
-[1]Widya       |07:42:24 | 30-12-2026| delay 10s...
-[1]Widya       |07:42:36 | 30-12-2026| [4/5] a6aa50c6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":20,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/widyafanisia/status/2138178360733697621
-[1]Widya       |07:42:36 | 30-12-2026| delay 10s...
-[1]Widya       |07:42:47 | 30-12-2026| [5/5] 6c65a8ab (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213815278618565 | proof=https://x.com/widyafanisia/status/2138178399928211203
-[1]Widya       |07:42:47 | 30-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Widya       |07:42:48 | 30-12-2026| [1/1] be7ac4e7 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"be7ac4e7-008d-4c1e-9807-a74a3d954859","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138152786185658 | proof=https://x.com/widyafanisia/status/2138178400949560239
+[1]Widya       |07:45:43 | 31-12-2026| [1/5] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/widyafanisia/status/2138541734352335292
+[1]Widya       |07:45:43 | 31-12-2026| delay 10s...
+[1]Widya       |07:45:54 | 31-12-2026| [2/5] 27da4ad6 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/widyafanisia/status/2138541814374603990
+[1]Widya       |07:45:54 | 31-12-2026| delay 10s...
+[1]Widya       |07:46:05 | 31-12-2026| [3/5] 43e1f4f2 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/widyafanisia/status/2138541781042656193
+[1]Widya       |07:46:05 | 31-12-2026| delay 10s...
+[1]Widya       |07:46:17 | 31-12-2026| [4/5] 59c1ef2b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/widyafanisia/status/2138541765766059312
+[1]Widya       |07:46:17 | 31-12-2026| delay 10s...
+[1]Widya       |07:46:28 | 31-12-2026| [5/5] 9b749cf7 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213851731371667 | proof=https://x.com/widyafanisia/status/2138541914596828877
+[1]Widya       |07:46:28 | 31-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Widya       |07:46:29 | 31-12-2026| [1/1] 0552f89c (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"0552f89c-1f00-4f96-b43b-87e6a960d2aa","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2138517313716678 | proof=https://x.com/widyafanisia/status/2138541781117890045
 --> [1]Widya menjalankan: Watch Anime
-[1]Widya       |07:42:48 | 30-12-2026| watch: semua video sudah completed
+[1]Widya       |07:46:29 | 31-12-2026| watch: semua video sudah completed
 --> [1]Widya menjalankan: Read Article
-[1]Widya       |07:42:48 | 30-12-2026| news: 38/38 artikel selesai dibaca
-[1]Widya       |07:42:49 | 30-12-2026| mint eligibility: {"userId":"1780798979921641472","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@widyafanisia","status":"submitted","revision":"c096ca46-528f-4486-90cd-535103094
-[1]Widya       |07:42:49 | 30-12-2026| news: semua artikel sudah dibaca
+[1]Widya       |07:46:29 | 31-12-2026| news: 38/38 artikel selesai dibaca
+[1]Widya       |07:46:30 | 31-12-2026| mint eligibility: {"userId":"1780798979921641472","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@widyafanisia","status":"submitted","revision":"c096ca46-528f-4486-90cd-535103094
+[1]Widya       |07:46:30 | 31-12-2026| news: semua artikel sudah dibaca
 --> [1]Widya menjalankan: Quiz Anime
 --> [1]Widya menjalankan: Music Missions (realtime, bisa lama!)
-[1]Widya       |07:42:50 | 30-12-2026| music: kedua misi sudah tercapai, stop
-[1]Widya       |07:42:51 | 30-12-2026| mission music-listens-10: sudah diklaim
-[1]Widya       |07:42:51 | 30-12-2026| mission music-minutes-30: sudah diklaim
-[1]Widya       |07:42:51 | 30-12-2026| mission anime-completed-3: sudah diklaim
+[1]Widya       |07:46:31 | 31-12-2026| music: kedua misi sudah tercapai, stop
+[1]Widya       |07:46:31 | 31-12-2026| mission music-listens-10: sudah diklaim
+[1]Widya       |07:46:31 | 31-12-2026| mission music-minutes-30: sudah diklaim
+[1]Widya       |07:46:31 | 31-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Widya menjalankan: Claim Missions
-[1]Widya       |07:42:51 | 30-12-2026| mission music-listens-10: sudah diklaim
-[1]Widya       |07:42:51 | 30-12-2026| mission music-minutes-30: sudah diklaim
-[1]Widya       |07:42:51 | 30-12-2026| mission anime-completed-3: sudah diklaim
+[1]Widya       |07:46:31 | 31-12-2026| mission music-listens-10: sudah diklaim
+[1]Widya       |07:46:31 | 31-12-2026| mission music-minutes-30: sudah diklaim
+[1]Widya       |07:46:31 | 31-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Widya menjalankan: Check Eligibility
 
 --- eligibility [1]Widya ---
-  @widyafanisia | score=5130 rank=778
-  tasks    [###-----------------] 1/6
+  @widyafanisia | score=5200 rank=743
+  tasks    [##########----------] 5/10
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -59,17 +59,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Widya menjalankan: Read Manga
-[1]Widya       |07:42:53 | 30-12-2026| manga: 0/13 chapter belum completed
+[1]Widya       |07:46:33 | 31-12-2026| manga: 0/13 chapter belum completed
 --> [1]Widya menjalankan: Get Gift
-[1]Widya       |07:42:54 | 30-12-2026| gift: 3/12 belum diterima
-[1]Widya       |07:42:54 | 30-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Widya       |07:42:57 | 30-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Widya       |07:42:59 | 30-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Widya       |07:46:35 | 31-12-2026| gift: 3/12 belum diterima
+[1]Widya       |07:46:35 | 31-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Widya       |07:46:37 | 31-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Widya       |07:46:40 | 31-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Widya menjalankan: Setup Profile
-[1]Widya       |07:43:02 | 30-12-2026| profile: bio="https://x.com/widyafanisia" fav=mony rewardAt=1791733809
-[1]Widya       |07:43:02 | 30-12-2026| profile: bonus sudah diklaim, skip
+[1]Widya       |07:46:42 | 31-12-2026| profile: bio="https://x.com/widyafanisia" fav=mony rewardAt=1791733809
+[1]Widya       |07:46:42 | 31-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Widya menjalankan: Bind Wallet
-[1]Widya       |07:43:02 | 30-12-2026| wallet: sudah terikat 8VQPiB8gkt... (solana)
+[1]Widya       |07:46:43 | 31-12-2026| wallet: sudah terikat 8VQPiB8gkt... (solana)
 
 == RINGKASAN ==
 - Widya: daily=claimed | tasks OK 6/6 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
